@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="This page is for the contact, you will find our address, phone number and email.">
+    <meta name="author" content="Pierre Hiram Floriant ALTIS">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="styles/rafting.css">
+</head>
+<!-- This is the body of the page -->
+
+<body>
+    <!-- The header that contains the navigation menu -->
+    <header>
+        <img src="images/z-rapids-trees.jpg" alt="my logo">
+        <!-- the nav element with the the four <a> tags. -->
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="trips.html">Trips</a></li>
+                <li><a href="contact.html">Contact US</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!-- this is for the main section -->
+    <main>
+        <section class="address">
+            <h3>Exceeding Your Passion</h3>
+            <p>
+                123 Main River Street <br>
+                Kolob, California <br>
+                +1 999 999 999 <br>
+                info@whitewater.com
+            </p>
+        </section>
+
+        <section class="galery">
+            <div class="location">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d481336.89662510104!2d-71.96278820917571!3d19.52252096614498!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sht!4v1796193296605!5m2!1sen!2sht" width="600" height="450" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </div>
+
+            <form action="">
+                <fieldset>
+                    <div class="form-item">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" placeholder="name">
+                    </div>
+
+                    <div class="form-item">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="email">
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <legend>Message Purpose</legend>
+                    <div claas="form-message">
+                        <label for="general-inquiry">General Inquiry</label>
+                        <input type="radio" id="general-inquiry" name="general-inquiry">
+
+                        <label for="reservation-question">Reservation Question</label>
+                        <input type="radio" id="reservation-question" name="reservation-question">
+
+                        <label for="website-suggestion">Website Suggestion</label>
+                        <input type="radio" id="website-suggestion" name="website-suggestion">
+                    </div>
+
+                    <div>
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" placeholder="Type here"></textarea>
+                    </div>
+
+                    <div class="form-item">
+                        <label for="subscribe">Please subscribe me to the monthly newsletter</label>
+                        <input type="checkbox" id="subscribe" name="subscribe">
+                    </div>
+                </fieldset>
+                <button type="submit">submit</button>
+            </form>
+        </section>
+
+        <section class="profile">
+            <h3>We are Here to serve You</h3>
+            <div class="galery-profile">
+                <figure>
+                    <img src="images/profile-hiram.jpg" alt="employee name and title">
+                    <figcaption>Pierre Hiram Floriant Altis - Manager</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="images/profile-etzerline.jpg" alt="employee name and title">
+                    <figcaption>Etzerline Nicolas - Logistic Coordinator</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="images/profile-hjunior.jpg" alt="employee name and title">
+                    <figcaption>Hiram Junior Altis - Rafting guide</figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+
+    <!-- The footer section contains a paragraph an a nav element. -->
+    <footer>
+        <p>&copy; 2026 😎 Exceeding Your Passion 👌 Pierre Hiram Floriant Altis 👌</p>
+        <!-- the class assignment socialmedia with the three images element encased by a anchor. -->
+        <nav class="socialmedia">
+            <a href="https://facebook.com"><img src="images/facebook.jpg" alt="Facebook"></a>
+
+            <a href="https://linkedin.com"><img src="images/linkedin.jpg" alt="Linkedin"></a>
+
+            <a href="https://instagram.com"><img src="images/instagram.jpg" alt="Instagram"></a>
+        </nav>
+    </footer>
+
+</body>
+
+</html>
